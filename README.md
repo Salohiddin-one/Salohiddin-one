@@ -1,8 +1,10 @@
 ## Hi there 👋
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
+My name is Salokhiddin, and I'm a web developer and interested in all things Data Science!
+
+- 🔭 I’m currently working on HorseThings, building a website along with online shopping platform.
+- 🌱 I’m currently learning Data Science
+- 👯 I’m looking to collaborate on making a podcast about Web Development on You Tube! Send me ideas to 
 
 
 <!--
